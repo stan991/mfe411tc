@@ -1,11 +1,3 @@
-"""Step 4: describe the target variable and its variation between fluids.
-
-Figure 1 compares the measured heat transfer coefficient on its original scale
-with the same values after a log10 transformation; the second panel motivates
-the log transform used for modelling. Figure 2 shows the distribution of h for
-each working fluid, ordered by median.
-"""
-
 import numpy as np
 import pandas as pd
 import matplotlib

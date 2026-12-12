@@ -1,12 +1,3 @@
-"""Step 5: rank the predictors by their monotonic association with h.
-
-Spearman rank correlation is used because the relationship between the operating
-variables and h is monotonic but non-linear, and a rank coefficient is not
-dominated by the few very large values at the top of the h range. Figure 3 shows
-the full correlation matrix; Figure 4 is an exploratory scatter of h against
-mass flux, coloured by heat flux.
-"""
-
 import pathlib
 import numpy as np
 import pandas as pd

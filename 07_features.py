@@ -1,16 +1,3 @@
-"""Step 7: test whether physics-informed features help (negative result).
-
-Two derived features are added: the reduced pressure P_sat / P_crit, which is a
-standard way of expressing how far a state sits from the critical point, and the
-ratio q / G, which is a proxy for the enthalpy change across the test section.
-
-The result is negative: none of the three models beats the Ridge model trained on
-the five raw variables, because the reduced pressure is a monotonic transform of
-saturation pressure for a given fluid and therefore adds collinearity rather than
-information. The experiment is kept because the report cites it as evidence that
-the missing thermophysical data, not the algorithm, is the limiting factor.
-"""
-
 import pathlib
 import numpy as np
 import pandas as pd

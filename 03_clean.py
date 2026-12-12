@@ -1,15 +1,3 @@
-"""Step 3: clean the dataset and save one tidy working table.
-
-Two kinds of redundancy are removed. First, four columns duplicate information
-that is already available elsewhere: saturation temperature in K and in C are
-one-to-one with saturation pressure, pressure is recorded twice (Pa and MPa),
-and the fluid name appears in a normalised and an as-published form. Second,
-rows that are identical in every field are dropped.
-
-The output is written to data/clean_data.csv and is the single input of all
-later scripts.
-"""
-
 import pandas as pd
 
 # Load the compiled dataset (header on the second row)

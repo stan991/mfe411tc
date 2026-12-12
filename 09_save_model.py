@@ -1,11 +1,3 @@
-"""Step 9: persist the fitted model and inspect it.
-
-The pipeline is fitted on the whole cleaned table, saved with joblib, reloaded,
-and used to predict a single record. Printing the steps, the intercept and the
-coefficients shows what the model actually contains: standardisation followed by
-a weighted sum, applied to log10(h).
-"""
-
 import pathlib
 import joblib
 import numpy as np

@@ -1,12 +1,3 @@
-"""Step 2: audit the dataset before any modelling.
-
-The audit covers the items that the coursework report must discuss: size and
-types, missing values, duplicate records, ranges of the numeric fields, the
-cardinality of each column, the distribution of the working fluids, and the
-number of independent sources. It also verifies that two pairs of columns carry
-the same information in different units.
-"""
-
 import pandas as pd
 import numpy as np
 

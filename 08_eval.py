@@ -1,11 +1,3 @@
-"""Step 8: evaluate the selected model and explain its behaviour.
-
-Three outputs are produced: a parity plot of predicted against measured h under
-grouped cross-validation, the permutation importance of each predictor computed
-on held-out sources, and the standardised Ridge coefficients, which give the
-direction of each effect.
-"""
-
 import pathlib
 import numpy as np
 import pandas as pd

@@ -1,15 +1,3 @@
-"""Step 6: train three models and compare two validation schemes.
-
-Models: a per-fluid median baseline, a Ridge regression and a random forest.
-Validation: GroupKFold with the source sheet as the group, so that every record
-of a study stays in one fold and the model is always tested on experiments it
-has never seen. The same random forest is then retrained on a random split, in
-order to quantify how much accuracy the leakage between records of the same rig
-can create.
-
-Target: log10(h), because h spans almost two orders of magnitude.
-"""
-
 import pathlib
 import numpy as np
 import pandas as pd

@@ -1,10 +1,3 @@
-"""Step 1: load the raw workbook and inspect its basic structure.
-
-The compiled dataset is stored in the sheet "All_Data". Its real header sits in
-the second spreadsheet row, so the file must be read with header=1; otherwise
-every column name becomes "Unnamed" and the numbers are parsed as text.
-"""
-
 import pandas as pd
 
 # Load the compiled dataset: one record per local heat transfer measurement
